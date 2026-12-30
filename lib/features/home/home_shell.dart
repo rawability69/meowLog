@@ -1,5 +1,6 @@
 // ignore: deprecated_member_use
 import 'package:flutter/material.dart';
+import 'package:pawlog/features/food_scanner/presentation/scanner_screen.dart';
 import 'package:pawlog/features/medications/presentation/today_dashboard_screen.dart';
 import 'package:pawlog/features/pets/presentation/pets_screen.dart';
 import 'package:pawlog/features/timeline/presentation/timeline_screen.dart';
@@ -16,15 +17,11 @@ class _HomeShellState extends State<HomeShell> {
 
   @override
   Widget build(BuildContext context) {
-    final destinations = <Widget>[
-      const TodayDashboardScreen(),
-      const TimelineScreen(),
-      const PetsScreen(),
-      const _PlaceholderTab(
-        title: 'Scanner',
-        subtitle: 'EU Pet Food Scanner placeholder coming in Milestone 4.',
-        icon: Icons.qr_code_scanner,
-      ),
+    const destinations = <Widget>[
+      TodayDashboardScreen(),
+      TimelineScreen(),
+      PetsScreen(),
+      ScannerScreen(),
     ];
 
     return Scaffold(
@@ -59,38 +56,6 @@ class _HomeShellState extends State<HomeShell> {
             label: 'Scanner',
           ),
         ],
-      ),
-    );
-  }
-}
-
-class _PlaceholderTab extends StatelessWidget {
-  const _PlaceholderTab({
-    required this.title,
-    required this.subtitle,
-    required this.icon,
-  });
-
-  final String title;
-  final String subtitle;
-  final IconData icon;
-
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: Text(title)),
-      body: Center(
-        child: Padding(
-          padding: const EdgeInsets.all(24),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Icon(icon, size: 56),
-              const SizedBox(height: 12),
-              Text(subtitle, textAlign: TextAlign.center),
-            ],
-          ),
-        ),
       ),
     );
   }

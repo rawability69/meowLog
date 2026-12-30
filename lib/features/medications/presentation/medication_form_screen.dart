@@ -78,7 +78,7 @@ class _MedicationFormScreenState extends ConsumerState<MedicationFormScreen> {
     _scheduleType = med?.scheduleType ?? ScheduleType.daily;
     _times = List<String>.from(config.times);
     _weekdays = Set<int>.from(config.weekdays);
-    final nowUtc = DateTime.now().toUtc();
+    final nowUtc = ref.read(clockProvider)().toUtc();
     _startDateUtc = med?.startDateUtc.toUtc() ??
         DateTime.utc(nowUtc.year, nowUtc.month, nowUtc.day, 8);
     _endDateUtc = med?.endDateUtc?.toUtc();
