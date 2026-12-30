@@ -5,7 +5,7 @@ PawLog is a fast, reliable, 100% offline-first Flutter app (Android-first, Mater
 ## Offline-First & Privacy Guarantee
 - **100% local SQLite storage** via Drift (`AppDatabase`) with UTC timestamps and foreign-key cascade deletes.
 - **Zero network permissions:** `android.permission.INTERNET` is intentionally absent from all Android manifests (`main`, `debug`, `profile`).
-- **No accounts, no cloud sync, no AI/LLM calls, no ads.**
+- **No accounts, no cloud sync, no AI/LLM calls (SOON), no ads.**
 
 ---
 
