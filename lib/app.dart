@@ -1,6 +1,7 @@
 // ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 import 'package:pawlog/core/theme/app_theme.dart';
+import 'package:pawlog/features/home/home_shell.dart';
 
 class PawLogApp extends StatelessWidget {
   const PawLogApp({super.key});
@@ -13,11 +14,7 @@ class PawLogApp extends StatelessWidget {
       theme: AppTheme.light(),
       darkTheme: AppTheme.dark(),
       themeMode: ThemeMode.system,
-      home: const Scaffold(
-        body: Center(
-          child: Text('PawLog'),
-        ),
-      ),
+      home: const HomeShell(),
     );
   }
 }
