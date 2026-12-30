@@ -2,6 +2,7 @@
 import 'package:flutter/material.dart';
 import 'package:pawlog/features/medications/presentation/today_dashboard_screen.dart';
 import 'package:pawlog/features/pets/presentation/pets_screen.dart';
+import 'package:pawlog/features/timeline/presentation/timeline_screen.dart';
 
 class HomeShell extends StatefulWidget {
   const HomeShell({super.key});
@@ -17,11 +18,7 @@ class _HomeShellState extends State<HomeShell> {
   Widget build(BuildContext context) {
     final destinations = <Widget>[
       const TodayDashboardScreen(),
-      const _PlaceholderTab(
-        title: 'Timeline',
-        subtitle: 'Symptom, medication & weight timeline coming in Milestone 3.',
-        icon: Icons.timeline,
-      ),
+      const TimelineScreen(),
       const PetsScreen(),
       const _PlaceholderTab(
         title: 'Scanner',
